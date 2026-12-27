@@ -181,8 +181,21 @@
       "language": "en-us",
       "checksum_sha256": null,
       "size_bytes": null
+    },
+    "msft-playwright-latest-20261227": {
+      "build_id": "msft-playwright-latest-20261227",
+      "build_number": "Latest",
+      "version": "Latest",
+      "title": "Windows 11 Latest",
+      "iso_url": "https://software.download.prss.microsoft.com/dbazure/Windows11_Client_x64_en-us_26300_9457.iso?t=6acb983e-6ca8-4ccb-8786-6a631acb6aa0&P1=1798427887&P2=602&P3=2&P4=mq9%2f0qrkFI4mCVeJRNcP6SANo4qikW8NY1LjFbG%2bRJSM627XjvhDWSOCOCI4gYsRiUJEIKVu7Ec6hcR%2b6d6pQ2DtkR0G8jDDiRSHkBVph8RllMLTuPsBrnnvZ4lpr18aMQQuzarPVCzZB9t1ZdxtOSkudwdq7Bc2bTvwi3bNRD2emrX66XVgmEMRXIgrBgnq1Rk0xAFcHWYBNj6Zis1CCwvk1V7ZH50VocIWAcy1ychNEckM9gZXd1FggzokbGLTAB9kjN5DsqUmWQMqWyT3LxqbBCH5ujPi3uBEeJf03RyZ7nmuFg7yh9HhcCNAmY4zclkaK0jMx4ubGcDSyhSapA%3d%3d",
+      "detected_date": "2026-12-27T03:18:09.155147",
+      "architecture": "amd64",
+      "channel": "retail",
+      "language": "en-us",
+      "checksum_sha256": null,
+      "size_bytes": null
     }
   },
-  "last_check": "2026-12-20T02:46:02.827727",
-  "check_count": 14
+  "last_check": "2026-12-27T03:18:09.862058",
+  "check_count": 15
 }
