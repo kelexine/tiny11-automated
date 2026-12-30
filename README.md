@@ -56,8 +56,8 @@ Real screenshots from a Tiny11 build — a near-empty, fast, bloat-free Windows 
 
 ## 📊 Project Stats
 
-- **📦 Total Downloads**: 368294 (and growing!)
-- **🌍 Active Users**: 368294 worldwide
+- **📦 Total Downloads**: 369400 (and growing!)
+- **🌍 Active Users**: 369400 worldwide
 - **✅ Build Success Rate**: 100%
 - **⏱️ Average Build Time**: ~30-50 minutes
 - **💾 ISO Size Reduction**: Up to 50% smaller (Windows 11 26H2)
